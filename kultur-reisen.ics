@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kultur-kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kultur Reisen
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:documenta16@kultur-kalender
+DTSTAMP:20261128T142354Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270920
+TRANSP:TRANSPARENT
+SUMMARY:Wochenende · ★ Festival · documenta 16
+LOCATION:Kassel
+DESCRIPTION:Weltweit wichtigste Ausstellung zeitgenössischer Kunst\, nur 
+ alle 5 Jahre.\n\nQuelle: documenta\nhttps://documenta.de
+URL:https://documenta.de
+END:VEVENT
+BEGIN:VEVENT
+UID:spm2027@kultur-kalender
+DTSTAMP:20261128T142354Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:Wochenende · ★ Festival · Skulptur Projekte Münster
+LOCATION:Münster
+DESCRIPTION:Nur alle 10 Jahre\; Skulptur im öffentlichen Raum – Kern de
+ iner Praxis.\n\nQuelle: Skulptur Projekte\nhttps://www.skulptur-projekte.
+ de
+URL:https://www.skulptur-projekte.de
+END:VEVENT
+END:VCALENDAR
