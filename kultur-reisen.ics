@@ -8,8 +8,36 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:muenchen-pinakothek-reich-20270116@kultur-kalender
+DTSTAMP:20261129T035413Z
+DTSTART;TZID=Europe/Berlin:20270116T220000
+DTEND;TZID=Europe/Berlin:20270117T000000
+SUMMARY:Wochenende · Konzert · Steve Reich: Nachtmusik der Moderne – M
+ ünchener Kammerorchester
+LOCATION:Pinakothek der Moderne\, München
+DESCRIPTION:Reich-Nachtkonzert im Museum (Triple Quartet\, Eight Lines\, D
+ ouble Sextet) – Kernname.\n\nQuelle: Namenssuche: Steve Reich\nhttps://
+ www.in-muenchen.de/events/nachtmusik-der-moderne-steve-reich.html
+URL:https://www.in-muenchen.de/events/nachtmusik-der-moderne-steve-reich.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-muziekgebouw-feldman-20270409@kultur-kalender
+DTSTAMP:20261129T035413Z
+DTSTART;TZID=Europe/Berlin:20270409T201500
+DTEND;TZID=Europe/Berlin:20270409T221500
+SUMMARY:Wochenende · Konzert · Morton Feldman: Triadic Memories – Pave
+ l Kolesnikov
+LOCATION:Muziekgebouw aan 't IJ\, Amsterdam
+DESCRIPTION:Feldmans großes spätes Klavierwerk\, über eine Stunde leise
+  – Kernwerk.\n\nQuelle: Namenssuche: Morton Feldman\nhttps://www.muziek
+ gebouw.nl/en/agenda/morton-feldman-s-intimate-sound-world-cxml
+URL:https://www.muziekgebouw.nl/en/agenda/morton-feldman-s-intimate-sound-
+ world-cxml
+END:VEVENT
+BEGIN:VEVENT
 UID:documenta16@kultur-kalender
-DTSTAMP:20261128T142354Z
+DTSTAMP:20261129T035413Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270920
 TRANSP:TRANSPARENT
@@ -21,7 +49,7 @@ URL:https://documenta.de
 END:VEVENT
 BEGIN:VEVENT
 UID:spm2027@kultur-kalender
-DTSTAMP:20261128T142354Z
+DTSTAMP:20261129T035413Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20271004
 TRANSP:TRANSPARENT
