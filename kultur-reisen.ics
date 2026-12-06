@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:muenchen-pinakothek-reich-20270116@kultur-kalender
-DTSTAMP:20261129T035413Z
+DTSTAMP:20261206T035526Z
 DTSTART;TZID=Europe/Berlin:20270116T220000
 DTEND;TZID=Europe/Berlin:20270117T000000
 SUMMARY:Wochenende · Konzert · Steve Reich: Nachtmusik der Moderne – M
@@ -22,8 +22,67 @@ URL:https://www.in-muenchen.de/events/nachtmusik-der-moderne-steve-reich.h
  tml
 END:VEVENT
 BEGIN:VEVENT
+UID:berlin-ctm2027-20270122@kultur-kalender
+DTSTAMP:20261206T035526Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Berlin · ★ Festival · CTM Festival 2027 »Process...ing«
+LOCATION:Berlin\, Radialsystem\, Berghain\, Volksbühne u. a.
+DESCRIPTION:Berlins zentrales Festival für Drone\, Noise und experimentel
+ le Elektronik – u. a. Kali Malone\, Stephen O'Malley\, Kaitlyn Aurelia 
+ Smith\, Bára Gísladóttir.\n\nQuelle: Berlin Festivals\nhttps://www.ctm
+ -festival.de/festival-2027/welcome
+URL:https://www.ctm-festival.de/festival-2027/welcome
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-ctm-kalimalone-burningsong-20270125@kultur-kalender
+DTSTAMP:20261206T035526Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270127
+TRANSP:TRANSPARENT
+SUMMARY:Berlin · Konzert · CTM 2027: Kali Malone »Burning Song« (25. +
+  26.01.)
+LOCATION:Kaiser-Wilhelm-Gedächtniskirche\, Berlin
+DESCRIPTION:Kali Malones Drone-Komposition in der Gedächtniskirche – Kl
+ ang als Raum in Reinform.\n\nQuelle: Berlin Festivals\nhttps://ra.co/news
+ /86029
+URL:https://ra.co/news/86029
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-maerzmusik2027-20270310@kultur-kalender
+DTSTAMP:20261206T035526Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:Berlin · ★ Festival · MaerzMusik 2027 – 25 Jahre
+LOCATION:Haus der Berliner Festspiele\, Schaperstraße 24\, Berlin
+DESCRIPTION:Jubiläumsausgabe mit Annea Lockwood\, Maryanne Amacher\, Paul
+ ine Oliveros\, Cage\, Klaus Lang und Rebecca Saunders – Zeit und Klang 
+ als Kernthema.\n\nQuelle: Berlin Festivals\nhttps://berlinerfestspiele.de
+ /en/maerzmusik
+URL:https://berlinerfestspiele.de/en/maerzmusik
+END:VEVENT
+BEGIN:VEVENT
+UID:denhaag-rewire2027-20270408@kultur-kalender
+DTSTAMP:20261206T035526Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:Reise (NL) · ★ Festival · Rewire 2027 – u. a. Robert Henke 
+ »FIRST LIGHT«\, Basinski\, Kubisch\, Davachi\, Hecker
+LOCATION:Rewire Festival\, Den Haag (mehrere Spielorte)
+DESCRIPTION:Robert Henke (Monolake\, Watchlist) mit neuer Arbeit plus Basi
+ nski\, Kubisch\, Davachi und Hecker – Drone\, Klang als Raum und Glitch
+  auf einem Festival.\n\nQuelle: Namenssuche: Monolake (Robert Henke)\nhtt
+ ps://www.festivalinfo.nl/news/59717/Eerste-61-artiesten-aangekondigd-voor
+ -Rewire-Festival-2027/
+URL:https://www.festivalinfo.nl/news/59717/Eerste-61-artiesten-aangekondig
+ d-voor-Rewire-Festival-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:amsterdam-muziekgebouw-feldman-20270409@kultur-kalender
-DTSTAMP:20261129T035413Z
+DTSTAMP:20261206T035526Z
 DTSTART;TZID=Europe/Berlin:20270409T201500
 DTEND;TZID=Europe/Berlin:20270409T221500
 SUMMARY:Wochenende · Konzert · Morton Feldman: Triadic Memories – Pave
@@ -37,7 +96,7 @@ URL:https://www.muziekgebouw.nl/en/agenda/morton-feldman-s-intimate-sound-
 END:VEVENT
 BEGIN:VEVENT
 UID:documenta16@kultur-kalender
-DTSTAMP:20261129T035413Z
+DTSTAMP:20261206T035526Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270920
 TRANSP:TRANSPARENT
@@ -49,7 +108,7 @@ URL:https://documenta.de
 END:VEVENT
 BEGIN:VEVENT
 UID:spm2027@kultur-kalender
-DTSTAMP:20261129T035413Z
+DTSTAMP:20261206T035526Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20271004
 TRANSP:TRANSPARENT
