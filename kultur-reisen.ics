@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:muenchen-pinakothek-reich-20270116@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270116T220000
 DTEND;TZID=Europe/Berlin:20270117T000000
 SUMMARY:Wochenende · Konzert · Steve Reich: Nachtmusik der Moderne – M
@@ -23,7 +23,7 @@ URL:https://www.in-muenchen.de/events/nachtmusik-der-moderne-steve-reich.h
 END:VEVENT
 BEGIN:VEVENT
 UID:berlin-ctm2027-20270122@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -37,7 +37,7 @@ URL:https://www.ctm-festival.de/festival-2027/welcome
 END:VEVENT
 BEGIN:VEVENT
 UID:berlin-ctm-kalimalone-burningsong-20270125@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270127
 TRANSP:TRANSPARENT
@@ -51,7 +51,7 @@ URL:https://ra.co/news/86029
 END:VEVENT
 BEGIN:VEVENT
 UID:berlin-maerzmusik2027-20270310@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -64,8 +64,21 @@ DESCRIPTION:Jubiläumsausgabe mit Annea Lockwood\, Maryanne Amacher\, Paul
 URL:https://berlinerfestspiele.de/en/maerzmusik
 END:VEVENT
 BEGIN:VEVENT
+UID:berlin-hbf-bhabha-20270319@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+TRANSP:TRANSPARENT
+SUMMARY:Berlin · Eröffnung · Huma Bhabha (bis 12.09.2027)
+LOCATION:Hamburger Bahnhof – Nationalgalerie der Gegenwart\, Berlin
+DESCRIPTION:Große Einzelausstellung der Bildhauerin Huma Bhabha – Skulp
+ tur aus Fundmaterial\, nah an deiner Praxis.\n\nQuelle: Berlin Festivals\
+ nhttps://e-flux.com/announcements/6788051/annual-programme-2027
+URL:https://e-flux.com/announcements/6788051/annual-programme-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:denhaag-rewire2027-20270408@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -82,7 +95,7 @@ URL:https://www.festivalinfo.nl/news/59717/Eerste-61-artiesten-aangekondig
 END:VEVENT
 BEGIN:VEVENT
 UID:amsterdam-muziekgebouw-feldman-20270409@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270409T201500
 DTEND;TZID=Europe/Berlin:20270409T221500
 SUMMARY:Wochenende · Konzert · Morton Feldman: Triadic Memories – Pave
@@ -96,7 +109,7 @@ URL:https://www.muziekgebouw.nl/en/agenda/morton-feldman-s-intimate-sound-
 END:VEVENT
 BEGIN:VEVENT
 UID:berlin-orbital-20270503@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270503T200000
 DTEND;TZID=Europe/Berlin:20270503T220000
 SUMMARY:Berlin · Konzert · Orbital
@@ -109,8 +122,22 @@ URL:https://www.berlin.de/en/tickets/electronic-dance/orbital/2027-05-03-o
  rbital-5966339a-585d-4abd-9e7f-82fe14d55b41/
 END:VEVENT
 BEGIN:VEVENT
+UID:berlin-biennale14-20270605@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:Berlin · ★ Festival · 14. Berlin Biennale »Central Europe Eas
+ tern Time« (Kurator: Vasyl Cherepanyn)
+LOCATION:Hamburger Bahnhof u. a. Orte\, Berlin
+DESCRIPTION:Biennale für zeitgenössische Kunst\, Blick auf Europa von Os
+ ten – ★ für eine Berlin-Reise im Sommer.\n\nQuelle: Berlin Festivals
+ \nhttps://www.visitberlin.de/de/node/2297394
+URL:https://www.visitberlin.de/de/node/2297394
+END:VEVENT
+BEGIN:VEVENT
 UID:documenta16@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270920
 TRANSP:TRANSPARENT
@@ -122,7 +149,7 @@ URL:https://documenta.de
 END:VEVENT
 BEGIN:VEVENT
 UID:spm2027@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20271004
 TRANSP:TRANSPARENT

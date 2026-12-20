@@ -8,124 +8,8 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ww-naescada-20261212@kultur-kalender
-DTSTAMP:20261213T035614Z
-DTSTART;TZID=Europe/Berlin:20261212T180000
-DTEND;TZID=Europe/Berlin:20261212T200000
-SUMMARY:Performance · NA ESCADA: Saturday Night Non-Radio-Radio-Show
-LOCATION:Westwerk\, Admiralitätstraße 74
-DESCRIPTION:Performative Live-Soap mit Sound und Video im Ausstellungsraum
- .\n\nQuelle: Westwerk\nhttps://westwerk.org/aktuell/fluctoplasma/na-escad
- a-saturday-night-non-radio-radio-show
-URL:https://westwerk.org/aktuell/fluctoplasma/na-escada-saturday-night-non
- -radio-radio-show
-END:VEVENT
-BEGIN:VEVENT
-UID:abaton-lastpictureshow-20261213@kultur-kalender
-DTSTAMP:20261213T035614Z
-DTSTART;TZID=Europe/Berlin:20261213T200000
-DTEND;TZID=Europe/Berlin:20261213T220000
-SUMMARY:Kino · Peter Bogdanovich: Die letzte Vorstellung (1971) – 100er
-  Filmreihe\, OmU
-LOCATION:Abaton\, Allende-Platz 3
-DESCRIPTION:Filmgeschichte in der 100er-Reihe: Schwarzweiß-Klassiker übe
- r Stillstand und vergehende Zeit.\n\nQuelle: Abaton\nhttps://www.abaton.d
- e/page.pl?index=kik
-URL:https://www.abaton.de/page.pl?index=kik
-END:VEVENT
-BEGIN:VEVENT
-UID:lichtmess-experimentell-20261214@kultur-kalender
-DTSTAMP:20261213T035614Z
-DTSTART;TZID=Europe/Berlin:20261214T200000
-DTEND;TZID=Europe/Berlin:20261214T220000
-SUMMARY:Kino · Drei experimentelle Filmpremieren (LETsDOK)
-LOCATION:Lichtmeß Kino\, Gaußstraße 25
-DESCRIPTION:Drei Experimentalfilm-Premieren an einem Abend – direkt im K
- ern deines Film-Profils.\n\nQuelle: Lichtmeß\nhttps://lichtmess-kino.de/
- programm/
-URL:https://lichtmess-kino.de/programm/
-END:VEVENT
-BEGIN:VEVENT
-UID:3001-sternbrueckeforever-20261214@kultur-kalender
-DTSTAMP:20261213T035614Z
-DTSTART;TZID=Europe/Berlin:20261214T203000
-DTEND;TZID=Europe/Berlin:20261214T223000
-SUMMARY:Kino · Christian Hornung: Sternbrücke Forever – mit Gast und F
- ilmgespräch
-LOCATION:3001 Kino\, Schanzenstraße 75
-DESCRIPTION:Doku über die Clubs und Menschen unter der Sternbrücke mit R
- egisseur im Gespräch – Hamburger Club- und Stadtraumgeschichte (auch Z
- eise 12.01. 20:00\, Abaton 17.12. 19:30).\n\nQuelle: 3001\nhttps://www.30
- 01-kino.de/de/programm/detail/26-12-14/11317-sternbruecke-forever/
-URL:https://www.3001-kino.de/de/programm/detail/26-12-14/11317-sternbrueck
- e-forever/
-END:VEVENT
-BEGIN:VEVENT
-UID:zeise-brokenenglish-20261215@kultur-kalender
-DTSTAMP:20261213T035614Z
-DTSTART;TZID=Europe/Berlin:20261215T173000
-DTEND;TZID=Europe/Berlin:20261215T193000
-SUMMARY:Kino · Iain Forsyth & Jane Pollard: Broken English (Preview)
-LOCATION:Zeise Kinos\, Friedensallee 7–9
-DESCRIPTION:Das Künstlerduo Forsyth & Pollard (20\,000 Days on Earth) bau
- t aus Archiv und inszeniertem 'Ministry for Not Forgetting' ein Artist-Fi
- lm-Porträt von Marianne Faithfull – Art-Rock-Bezug\, ab 17.12. auch im
-  3001.\n\nQuelle: Zeise Kinos\nhttps://www.zeise.de/index.php/film/4041
-URL:https://www.zeise.de/index.php/film/4041
-END:VEVENT
-BEGIN:VEVENT
-UID:locke-cinemasonore-20261215@kultur-kalender
-DTSTAMP:20261213T035614Z
-DTSTART;TZID=Europe/Berlin:20261215T190000
-DTEND;TZID=Europe/Berlin:20261215T210000
-SUMMARY:Konzert · Cinéma Sonore – Christmas Edition
-LOCATION:Locke
-DESCRIPTION:Experimentelle Musik live zu Film – Schnittstelle von Klang 
- und Bewegtbild\, Eintritt frei.\n\nQuelle: VAMH Gigs\nhttps://vamh.de/gig
- s
-URL:https://vamh.de/gigs
-END:VEVENT
-BEGIN:VEVENT
-UID:stubnitz-beaks-20261216@kultur-kalender
-DTSTAMP:20261213T035614Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-TRANSP:TRANSPARENT
-SUMMARY:Konzert · Beaks
-LOCATION:MS Stubnitz\, Baakenhöft 1
-DESCRIPTION:Experimenteller Post-Punk mit Elektronik (Randtreffer).\n\nQue
- lle: MS Stubnitz\nhttps://www.stubnitz.com/events/2026/dec/16-beaks.html
-URL:https://www.stubnitz.com/events/2026/dec/16-beaks.html
-END:VEVENT
-BEGIN:VEVENT
-UID:hfbk-kaya-whiteelephant-20261217@kultur-kalender
-DTSTAMP:20261213T035614Z
-DTSTART;TZID=Europe/Berlin:20261217T180000
-DTEND;TZID=Europe/Berlin:20261217T200000
-SUMMARY:Eröffnung · KAYA (Kerstin Brätsch & Debo Eilers): White Elephant
-LOCATION:ICAT\, HFBK Hamburg\, Lerchenfeld 2
-DESCRIPTION:Eröffnung im Akademie-Ausstellungsraum\; KAYA verschränkt Ma
- lerei\, Skulptur und Installation zu raumgreifenden Arbeiten.\n\nQuelle: 
- HFBK Hamburg\nhttps://hfbk-hamburg.de/en/calendar
-URL:https://hfbk-hamburg.de/en/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:frauhedi-deadenddance-20261217@kultur-kalender
-DTSTAMP:20261213T035614Z
-DTSTART;TZID=Europe/Berlin:20261217T190000
-DTEND;TZID=Europe/Berlin:20261217T210000
-SUMMARY:Konzert · Dead End Dance\, Tanz auf den Trümmern
-LOCATION:Frau Hedi\, Landungsbrücken
-DESCRIPTION:DIY-Abend mit Post-Punk und Darkwave\, der in deinen Cluster S
- ynth-Post-Punk passt\; vorher besser kurz in die Bands reinhören.\n\nQue
- lle: Sperrstunde\nhttps://sperrstunde.org/events/2026-12-17-dead-end-danc
- e-tanz-auf-den-truemmern
-URL:https://sperrstunde.org/events/2026-12-17-dead-end-dance-tanz-auf-den-
- truemmern
-END:VEVENT
-BEGIN:VEVENT
 UID:stubnitz-stockmann-20261218@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -137,36 +21,8 @@ DESCRIPTION:Zwei Abende Post-Punk und New Wave (18.–19.12.).\n\nQuelle:
 URL:https://www.stubnitz.com/events/2026/dec/18-stockmannfri.html
 END:VEVENT
 BEGIN:VEVENT
-UID:metropolis-zwischentagundtraum-20261218@kultur-kalender
-DTSTAMP:20261213T035614Z
-DTSTART;TZID=Europe/Berlin:20261218T190000
-DTEND;TZID=Europe/Berlin:20261218T210000
-SUMMARY:Kino · Zwischen Tag und Traum: Kurzfilme\, Texte und Live-Musik z
- u den Themen einer Nacht
-LOCATION:Metropolis Kino\, Kleine Theaterstraße 10
-DESCRIPTION:Kurzfilmprogramm mit Live-Musik und Texten in der Kinemathek 
- – künstlerischer Abend zwischen Bild und Klang (Details vorab prüfen)
- .\n\nQuelle: Metropolis\nhttps://www.hamburg-tourism.de/sehen-erleben/ver
- anstaltungen/veranstaltungsorte/metropolis-kino/
-URL:https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstal
- tungsorte/metropolis-kino/
-END:VEVENT
-BEGIN:VEVENT
-UID:baalsaal-nonchalant-20261218@kultur-kalender
-DTSTAMP:20261213T035614Z
-DTSTART;TZID=Europe/Berlin:20261218T235900
-DTEND;TZID=Europe/Berlin:20261219T015900
-SUMMARY:Club · NONCHALANT: Specific Objects & Steven Shade – Sophistica
- ted Techno & Dub Techno
-LOCATION:Baalsaal\, Reeperbahn 25
-DESCRIPTION:Ausdrücklich als Dub Techno angekündigte Nacht – genau dei
- n Dub-Techno-Cluster.\n\nQuelle: Club-Sammelseite (11 Hamburger Clubs)\nh
- ttps://www.technoairlines.com/event/nonchalant-baalsaal-2026-12-18
-URL:https://www.technoairlines.com/event/nonchalant-baalsaal-2026-12-18
-END:VEVENT
-BEGIN:VEVENT
 UID:3001-inbewegung-20261219@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20261219T153000
 DTEND;TZID=Europe/Berlin:20261219T173000
 SUMMARY:Kino · Coffee and Cinema: In Bewegung (Kurzfilmprogramm)
@@ -179,7 +35,7 @@ URL:https://www.3001-kino.de/programm/detail/26-12-19/11363-coffee-and-cin
 END:VEVENT
 BEGIN:VEVENT
 UID:ww-soniccatoptric-20261219@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20261219T203000
 DTEND;TZID=Europe/Berlin:20261219T223000
 SUMMARY:Konzert · Audible Instances: Sonic Catoptric
@@ -190,7 +46,7 @@ URL:https://westwerk.org/aktuell/konzert-sonic-catoptric
 END:VEVENT
 BEGIN:VEVENT
 UID:nachtasyl-damagedgoods-20261219@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20261219T220000
 DTEND;TZID=Europe/Berlin:20261220T000000
 SUMMARY:Club · Damaged Goods – Post-Punk & Synth Party
@@ -203,8 +59,33 @@ URL:https://sperrstunde.org/events/2026-12-19-damaged-goods-post-punk-synt
  h-party
 END:VEVENT
 BEGIN:VEVENT
+UID:turtur-schmeeelz-20261220@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20261220T130000
+DTEND;TZID=Europe/Berlin:20261220T210000
+SUMMARY:Club · Flausch am Sonntag & Schmeeelz Ambient Abend (Hybrid-DJ-Se
+ ts\, analoge Live-Visuals)
+LOCATION:Turtur\, Hamburg
+DESCRIPTION:Ganztägiger Ambient-Sonntag mit analogen Live-Visuals – Kla
+ ng und Bild als Raum.\n\nQuelle: Sperrstunde\nhttps://sperrstunde.org/eve
+ nts
+URL:https://sperrstunde.org/events
+END:VEVENT
+BEGIN:VEVENT
+UID:locke-ambientforte-20261220@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20261220T160000
+DTEND;TZID=Europe/Berlin:20261220T210000
+SUMMARY:Club · Ambient Forte with Knospt
+LOCATION:Locke\, Hamburg
+DESCRIPTION:Sonntagnachmittags-Ambient in der Locke – Klang als Raum\, p
+ asst zur Drone-/Ambient-Linie.\n\nQuelle: Club-Sammelseite (11 Hamburger 
+ Clubs)\nhttps://www.technoairlines.com/events/hamburg/2026-12
+URL:https://www.technoairlines.com/events/hamburg/2026-12
+END:VEVENT
+BEGIN:VEVENT
 UID:zeise-hamburginbunt-20261221@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20261221T193000
 DTEND;TZID=Europe/Berlin:20261221T213000
 SUMMARY:Kino · Hermann Pölking: Hamburg. In bunt. Farbfilme 1935–1965
@@ -214,8 +95,32 @@ DESCRIPTION:Archivfilm-Montage\, Filmgeschichte mit Autor zu Gast.\n\nQuel
 URL:https://cdn.zeise.de/133-0-Sonderveranstaltungen.html
 END:VEVENT
 BEGIN:VEVENT
+UID:roteflora-dubcafe-20261224@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20261224T190000
+DTEND;TZID=Europe/Berlin:20261225T030000
+SUMMARY:Club · Dubcafé Weihnachtsspecial mit Screening »Babylon« (1980)
+LOCATION:Rote Flora\, Hamburg
+DESCRIPTION:Dub-Soundsystem plus Franco Rossos Babylon – Dub-Cluster mit
+  Filmgeschichte.\n\nQuelle: Sperrstunde\nhttps://sperrstunde.org/events
+URL:https://sperrstunde.org/events
+END:VEVENT
+BEGIN:VEVENT
+UID:pudel-aroma11-20261225@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20261225T220000
+DTEND;TZID=Europe/Berlin:20261226T040000
+SUMMARY:Club · AROMA 11 – BL & Bombe\, John Joses\, Cynthia Matisse (Br
+ aindance)
+LOCATION:Golden Pudel Club\, Hamburg
+DESCRIPTION:Braindance-Nacht im Pudel – direkte Linie zu Aphex Twin/Reph
+ lex und dem IDM-Cluster.\n\nQuelle: Golden Pudel Club\nhttps://pudel.com/
+ programm
+URL:https://pudel.com/programm
+END:VEVENT
+BEGIN:VEVENT
 UID:kh-futurecontinuous-20261121-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -228,7 +133,7 @@ URL:https://kunsthaushamburg.de/en/exhibitions/future-continuous-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hk-signa-20261208-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -243,7 +148,7 @@ URL:https://kampnagel.de/en/productions/kandthecity-signa-ich-lüge-um-zu-
 END:VEVENT
 BEGIN:VEVENT
 UID:hk-yamaoka-20260821-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -257,7 +162,7 @@ URL:https://www.hamburger-kunsthalle.de/en/exhibitions/carrie-yamaoka
 END:VEVENT
 BEGIN:VEVENT
 UID:bmovie-hoerbarausklang-20261228@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20261228T200000
 DTEND;TZID=Europe/Berlin:20261228T220000
 SUMMARY:Konzert · Hörbar: Ausklangfestival
@@ -268,8 +173,20 @@ DESCRIPTION:Jahresabschluss der Hörbar mit experimenteller und elektroaku
 URL:https://www.b-movie.de/programm/
 END:VEVENT
 BEGIN:VEVENT
+UID:vamh-ausklang-frimco-20261229@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20261229T193000
+DTEND;TZID=Europe/Berlin:20261229T213000
+SUMMARY:Konzert · Ausklangfestival Tag 2: HAM.FRIMCO Improv Orchestra
+LOCATION:Klabauter Theater\, Jungestraße 7a\, Hamburg
+DESCRIPTION:Zweiter Abend des Hörbar-Ausklangfestivals: improvisierendes 
+ Orchester der Hamburger Experimentalszene.\n\nQuelle: VAMH Gigs\nhttps://
+ www.vamh.de/gigs/5822
+URL:https://www.vamh.de/gigs/5822
+END:VEVENT
+BEGIN:VEVENT
 UID:locke-ramloeser-20270103@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270103T160000
 DTEND;TZID=Europe/Berlin:20270103T220000
 SUMMARY:Club · Ambient & Dubtechno – ram_löser
@@ -280,7 +197,7 @@ URL:https://ra.co/events/2590545
 END:VEVENT
 BEGIN:VEVENT
 UID:studio-bartonfink-20270103@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270103T180000
 DTEND;TZID=Europe/Berlin:20270103T200000
 SUMMARY:Kino · Joel & Ethan Coen: Barton Fink (1991) – Reihe The Coen S
@@ -293,7 +210,7 @@ URL:https://www.studio-kino.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:hfbk-dukheejordan-20270105@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270105T181500
 DTEND;TZID=Europe/Berlin:20270105T201500
 SUMMARY:Vortrag · Anne Duk Hee Jordan – Vortrag in der Reihe Planetary 
@@ -305,8 +222,45 @@ DESCRIPTION:Künstlerin\, die mit Installation\, Ökologie und Wahrnehmung
 URL:https://hfbk-hamburg.de/en/calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:kh-panorama29-20270107@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20270107T180000
+DTEND;TZID=Europe/Berlin:20270107T220000
+SUMMARY:Konzert · Foyer Panorama XXIX: jinO.o & dj nnnn
+LOCATION:Kunsthaus Hamburg
+DESCRIPTION:Klangreihe im Kunsthaus-Foyer – Sound im Ausstellungsraum.\n
+ \nQuelle: Kunsthaus Hamburg\nhttps://kunsthaushamburg.de/en/events/
+URL:https://kunsthaushamburg.de/en/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:pudel-saturnite-20270109@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20270109T220000
+DTEND;TZID=Europe/Berlin:20270110T050000
+SUMMARY:Club · SATURNITE – Soundstream\, Snow
+LOCATION:Golden Pudel Club\, Hamburg
+DESCRIPTION:Soundstream (Frank Timm) aus dem Hard-Wax-/Basic-Channel-Umfel
+ d: Loop-Musik zwischen Dub-Techno und Disco.\n\nQuelle: Club-Sammelseite 
+ (11 Hamburger Clubs)\nhttps://www.technoairlines.com/events/hamburg/2027-
+ 01
+URL:https://www.technoairlines.com/events/hamburg/2027-01
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-futurecontinuous-finissage-20270110@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20270110T140000
+DTEND;TZID=Europe/Berlin:20270110T180000
+SUMMARY:Ausstellung · Finissage Future Continuous – Performances von Ja
+ grut Raval & Kenneth Lin
+LOCATION:Kunsthaus Hamburg
+DESCRIPTION:Finissage mit Performances – letzte Gelegenheit für die Sti
+ pendiat:innen-Ausstellung.\n\nQuelle: Kunsthaus Hamburg\nhttps://kunsthau
+ shamburg.de/en/events/
+URL:https://kunsthaushamburg.de/en/events/
+END:VEVENT
+BEGIN:VEVENT
 UID:elphi-resonanz-geburtstag-20270113@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270113T193000
 DTEND;TZID=Europe/Berlin:20270113T213000
 SUMMARY:Konzert · Ensemble Resonanz Geburtstagskonzert – Dessner\, Ann 
@@ -321,7 +275,7 @@ URL:https://www.elbphilharmonie.de/de/programm/ensemble-resonanz-charly-hu
 END:VEVENT
 BEGIN:VEVENT
 UID:zeise-vaterland-20270114@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270114T170000
 DTEND;TZID=Europe/Berlin:20270114T190000
 SUMMARY:Kino · Paweł Pawlikowski: Vaterland – mit Hanns Zischler
@@ -333,7 +287,7 @@ URL:https://cdn.zeise.de/133-0-Sonderveranstaltungen.html
 END:VEVENT
 BEGIN:VEVENT
 UID:hfbk-onabolu-20270114@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270114T180000
 DTEND;TZID=Europe/Berlin:20270114T200000
 SUMMARY:Eröffnung · Tobi Onabolu: Rhythm Is the Soul of Life
@@ -345,7 +299,7 @@ URL:https://hfbk-hamburg.de/en/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:zeise-fassaden-20270115@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270115T180000
 DTEND;TZID=Europe/Berlin:20270115T200000
 SUMMARY:Kino · Alina Cyranek: Fassaden
@@ -356,7 +310,7 @@ URL:https://cdn.zeise.de/133-0-Sonderveranstaltungen.html
 END:VEVENT
 BEGIN:VEVENT
 UID:kvhbf-cracksveins-20261003-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
@@ -369,7 +323,7 @@ URL:https://www.kvhbf.de
 END:VEVENT
 BEGIN:VEVENT
 UID:zeise-2001-20270119@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270119T200000
 DTEND;TZID=Europe/Berlin:20270119T220000
 SUMMARY:Kino · Stanley Kubrick: 2001 – Odyssee im Weltraum (1968) – R
@@ -383,7 +337,7 @@ URL:https://www.zeise.de/film/3071
 END:VEVENT
 BEGIN:VEVENT
 UID:kampnagel-klubkatarakt21-20270121@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270124
 TRANSP:TRANSPARENT
@@ -398,7 +352,7 @@ URL:https://www.hamburg.de/kultur/festival/klub-katarakt-381630
 END:VEVENT
 BEGIN:VEVENT
 UID:resonanz-movingbach-20270122@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
@@ -412,7 +366,7 @@ URL:https://rausgegangen.de/en/events/urban-string-moving-bach-0/
 END:VEVENT
 BEGIN:VEVENT
 UID:kampnagel-klubkatarakt21-freitag-20270122@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270122T180000
 DTEND;TZID=Europe/Berlin:20270122T200000
 SUMMARY:Konzert · klub katarakt 21 – Freitag: Kutin/Lechner »ROTOЯ 
@@ -428,7 +382,7 @@ URL:https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstal
 END:VEVENT
 BEGIN:VEVENT
 UID:ww-luetzen-20270122@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270122T190000
 DTEND;TZID=Europe/Berlin:20270122T210000
 SUMMARY:Eröffnung · André Lützen: Hauptstraße Deutschland (Buch + Aus
@@ -441,10 +395,9 @@ URL:https://westwerk.org/aktuell/buchvorstellung-hauptstrasse-deutschland
 END:VEVENT
 BEGIN:VEVENT
 UID:kh-hochscheitern-20270123-eroeff@kultur-kalender
-DTSTAMP:20261213T035614Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20270122T190000
+DTEND;TZID=Europe/Berlin:20270122T220000
 SUMMARY:Eröffnung · hochscheitern – Jahresausstellung BBK Hamburg (mit
   PULSARE-Performances)
 LOCATION:Kunsthaus Hamburg\, Klosterwall 15
@@ -455,8 +408,20 @@ DESCRIPTION:Juryierte Gruppenschau zum Scheitern als Wendepunkt mit Perfor
 URL:https://kunsthaushamburg.de/en/exhibitions/hochscheitern/
 END:VEVENT
 BEGIN:VEVENT
+UID:3001-objeta-20270123@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20270123T183000
+DTEND;TZID=Europe/Berlin:20270123T203000
+SUMMARY:Kino · Ann Oren: Objet A (2026) – mit Gast und Filmgespräch
+LOCATION:3001 Kino\, Hamburg
+DESCRIPTION:Neuer Film der Künstlerin Ann Oren (Piaffe) mit Filmgespräch
+  – Künstler:innenkino.\n\nQuelle: 3001\nhttps://www.3001-kino.de/progr
+ amm/detail/27-01-23/11441-objet-a/
+URL:https://www.3001-kino.de/programm/detail/27-01-23/11441-objet-a/
+END:VEVENT
+BEGIN:VEVENT
 UID:kampnagel-klubkatarakt21-samstag-20270123@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270123T193000
 DTEND;TZID=Europe/Berlin:20270123T213000
 SUMMARY:★ Konzert · klub katarakt 21 – Lange Nacht: OEIN\, Aulbert/Ch
@@ -472,7 +437,7 @@ URL:https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstal
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-lso-adams-20270124@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270124T200000
 DTEND;TZID=Europe/Berlin:20270124T220000
 SUMMARY:Konzert · LSO / Víkingur Ólafsson / John Adams
@@ -485,7 +450,7 @@ URL:https://www.elbphilharmonie.de/en/whats-on/london-symphony-orchestra-v
 END:VEVENT
 BEGIN:VEVENT
 UID:kampnagel-papadopoulos-20270128@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270128T200000
 DTEND;TZID=Europe/Berlin:20270128T220000
 SUMMARY:Performance · Christos Papadopoulos: My Fierce Ignorant Step
@@ -499,7 +464,7 @@ URL:https://kampnagel.de/produktionen/christos-papadopoulos-my-fierce-igno
 END:VEVENT
 BEGIN:VEVENT
 UID:planetarium-emika-20270129@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270129T190000
 DTEND;TZID=Europe/Berlin:20270129T210000
 SUMMARY:Konzert · Emika – Fountain Immersive Live
@@ -511,7 +476,7 @@ URL:https://www.technoairlines.com/events/hamburg/2027-01
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-visions-bjarnason-20270129@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270129T200000
 DTEND;TZID=Europe/Berlin:20270129T220000
 SUMMARY:Konzert · Elbphilharmonie Visions: NDR EO / Alan Gilbert – Bjar
@@ -525,7 +490,7 @@ URL:https://www.elbphilharmonie.de/en/whats-on/ndr-elbphilharmonie-orchest
 END:VEVENT
 BEGIN:VEVENT
 UID:kampnagel-voyager2-20270129@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270129T200000
 DTEND;TZID=Europe/Berlin:20270129T220000
 SUMMARY:Konzert · Horwitz / Pelosi / Lambertz – Voyager Sound Archive #2
@@ -537,7 +502,7 @@ URL:https://kampnagel.de/kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:ww-eckhardt-20270130@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270130T180000
 DTEND;TZID=Europe/Berlin:20270130T200000
 SUMMARY:Konzert · John Eckhardt: SÅNG (Kontrabass solo)
@@ -548,7 +513,7 @@ URL:https://westwerk.org/aktuell/john-eckhardt
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-visions-hrso-20270130@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270130T200000
 DTEND;TZID=Europe/Berlin:20270130T220000
 SUMMARY:Konzert · Elbphilharmonie Visions: hr-Sinfonieorchester / Raschè
@@ -564,7 +529,7 @@ URL:https://www.elbphilharmonie.de/en/whats-on/hr-sinfonieorchester-rasche
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-resonanz-aurora-20270202@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270202T193000
 DTEND;TZID=Europe/Berlin:20270202T213000
 SUMMARY:Konzert · Ensemble Resonanz »aurora« – Saunders (UA)\, Eötv
@@ -579,7 +544,7 @@ URL:https://www.elbphilharmonie.de/en/whats-on/ensemble-resonanz-sophie-lu
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-resonanz-aurora-20270203@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270203T193000
 DTEND;TZID=Europe/Berlin:20270203T213000
 SUMMARY:Konzert · Ensemble Resonanz »aurora« – Saunders\, Eötvös\; 
@@ -594,8 +559,19 @@ URL:https://www.elbphilharmonie.de/de/programm/ensemble-resonanz-sophie-lu
  cke-goran-stevanovich-enno-poppe/28110
 END:VEVENT
 BEGIN:VEVENT
+UID:ww-witchnmonk-20270203@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20270203T200000
+DTEND;TZID=Europe/Berlin:20270203T220000
+SUMMARY:Konzert · Witch'n'Monk (Mauricio Velasierra\, Heidi Heidelberg)
+LOCATION:Westwerk\, Hamburg
+DESCRIPTION:Berliner Duo zwischen Experimentalmusik und freier Improvisati
+ on im Westwerk.\n\nQuelle: Westwerk\nhttps://westwerk.org/vorschau
+URL:https://westwerk.org/vorschau
+END:VEVENT
+BEGIN:VEVENT
 UID:stubnitz-whytheeye-20270204@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 TRANSP:TRANSPARENT
@@ -609,7 +585,7 @@ URL:https://www.stubnitz.com/events/2027/feb/04-whytheeye.html
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-visions-zimoun-20270204@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270204T200000
 DTEND;TZID=Europe/Berlin:20270204T220000
 SUMMARY:Konzert · Elbphilharmonie Visions: Zimoun (UA) – Kontrabass-Ens
@@ -624,7 +600,7 @@ URL:https://www.elbphilharmonie.de/en/whats-on/kontrabassistinnen-der-ndr-
 END:VEVENT
 BEGIN:VEVENT
 UID:kampnagel-metropoliskreidler-20270205@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270205T193000
 DTEND;TZID=Europe/Berlin:20270205T213000
 SUMMARY:★ Konzert · 100 Jahre Metropolis – live vertont von Kreidler
@@ -638,7 +614,7 @@ URL:https://kampnagel.de/produktionen/100-jahre-metropolis-live-vertont-vo
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-visions-lizalim-20270205@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270205T200000
 DTEND;TZID=Europe/Berlin:20270205T220000
 SUMMARY:Konzert · Elbphilharmonie Visions: WDR SO / Elena Schwarz – Liz
@@ -652,7 +628,7 @@ URL:https://www.elbphilharmonie.de/en/whats-on/wdr-sinfonieorchester-valer
 END:VEVENT
 BEGIN:VEVENT
 UID:hk-novros-20261009-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -666,7 +642,7 @@ URL:https://www.hamburger-kunsthalle.de/en/exhibitions/david-novros
 END:VEVENT
 BEGIN:VEVENT
 UID:stubnitz-zabelov-20270207@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -679,7 +655,7 @@ URL:https://www.stubnitz.com/events/2027/feb/
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-visions-davidlang-20270207@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270207T200000
 DTEND;TZID=Europe/Berlin:20270207T220000
 SUMMARY:Konzert · Elbphilharmonie Visions: SWR SO – David Lang (neues K
@@ -693,7 +669,7 @@ URL:https://www.elbphilharmonie.de/en/whats-on/swr-symphonieorchester-rei-
 END:VEVENT
 BEGIN:VEVENT
 UID:kvhh-bertolino-vortrag-20270210@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270210T190000
 DTEND;TZID=Europe/Berlin:20270210T210000
 SUMMARY:Vortrag · Michele Bertolino über Karen Kilimnik
@@ -705,7 +681,7 @@ URL:https://www.e-flux.com/announcements/6788357/karen-kilimnik
 END:VEVENT
 BEGIN:VEVENT
 UID:stubnitz-saintjust-20270211@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 TRANSP:TRANSPARENT
@@ -718,7 +694,7 @@ URL:https://www.stubnitz.com/events/2027/feb/11-saintjust.html
 END:VEVENT
 BEGIN:VEVENT
 UID:hfbk-jahresausstellung2027-20270211@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270211T190000
 DTEND;TZID=Europe/Berlin:20270211T210000
 SUMMARY:Eröffnung · HFBK Jahresausstellung 2027 (Eröffnung + Preisverle
@@ -730,7 +706,7 @@ URL:https://hfbk-hamburg.de/en/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:stubnitz-lustforyouth-20270212@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 TRANSP:TRANSPARENT
@@ -743,7 +719,7 @@ URL:https://www.stubnitz.com/events/2027/feb/12-lustforyouth.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ww-sparks-20270212@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270212T180000
 DTEND;TZID=Europe/Berlin:20270212T200000
 SUMMARY:Eröffnung · Sparks – Fotografie-Absolvent*innen HAW Hamburg
@@ -754,7 +730,7 @@ URL:https://westwerk.org/aktuell
 END:VEVENT
 BEGIN:VEVENT
 UID:kvhh-kilimnik-20261106-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -768,7 +744,7 @@ URL:https://www.e-flux.com/announcements/6788357/karen-kilimnik
 END:VEVENT
 BEGIN:VEVENT
 UID:kh-hochscheitern-20270123-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -781,7 +757,7 @@ URL:https://kunsthaushamburg.de/en/exhibitions/hochscheitern/
 END:VEVENT
 BEGIN:VEVENT
 UID:stubnitz-mercygirl-20270216@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 TRANSP:TRANSPARENT
@@ -794,7 +770,7 @@ URL:https://www.stubnitz.com/events/2027/feb/
 END:VEVENT
 BEGIN:VEVENT
 UID:stubnitz-maryocher-20270217@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
@@ -808,7 +784,7 @@ URL:https://www.stubnitz.com/events/2027/feb/17-maryocher.html
 END:VEVENT
 BEGIN:VEVENT
 UID:stubnitz-fehlfarben-20270220@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 TRANSP:TRANSPARENT
@@ -821,8 +797,36 @@ DESCRIPTION:Fehlfarben-Gründungsgitarrist spielt die frühen Post-Punk/ND
 URL:https://www.stubnitz.com/events/2027/feb/20-thomasschweb.html
 END:VEVENT
 BEGIN:VEVENT
+UID:falckenberg-pensato-performance-20270226@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20270226T183000
+DTEND;TZID=Europe/Berlin:20270226T200000
+SUMMARY:Ausstellung · Performance BACKSTAGE: The Donald Duck Desaster –
+  A Tribute to Joyce Pensato (auch 27.02. 17:30)
+LOCATION:Sammlung Falckenberg\, Hamburg-Harburg
+DESCRIPTION:Performance zur Pensato-Ausstellung in der Sammlung Falckenber
+ g.\n\nQuelle: Deichtorhallen / PHOXXI\nhttps://www.deichtorhallen.de/de/k
+ alender/
+URL:https://www.deichtorhallen.de/de/kalender/
+END:VEVENT
+BEGIN:VEVENT
+UID:elphi-nono-prometeo-20270306@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20270306T200000
+DTEND;TZID=Europe/Berlin:20270306T223000
+SUMMARY:★ Konzert · Luigi Nono: Prometeo – SWR Symphonieorchester / F
+ rançois-Xavier Roth
+LOCATION:Elbphilharmonie\, Großer Saal
+DESCRIPTION:Nonos Hör-Tragödie: Klang als Raum\, Stille und Fragment –
+  Schlüsselwerk der Neuen Musik\, selten live.\n\nQuelle: Elbphilharmonie
+  / Laeiszhalle\nhttps://www.elbphilharmonie.de/en/whats-on/AM/EPGS/KUPA/K
+ VAE/LHGS/NM/TICKETS/
+URL:https://www.elbphilharmonie.de/en/whats-on/AM/EPGS/KUPA/KVAE/LHGS/NM/T
+ ICKETS/
+END:VEVENT
+BEGIN:VEVENT
 UID:stubnitz-buzzkull-20270307@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -835,7 +839,7 @@ URL:https://www.stubnitz.com/events/2027/mar/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:stubnitz-marcelduchamp-20270310@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 TRANSP:TRANSPARENT
@@ -848,7 +852,7 @@ URL:https://www.stubnitz.com/events/2027/mar/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:kh-choari-20270313-eroeff@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -861,7 +865,7 @@ URL:https://kunsthaushamburg.de/en/exhibitions/cho-ari/
 END:VEVENT
 BEGIN:VEVENT
 UID:dh-steyerl-20261030-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -875,7 +879,7 @@ URL:https://www.deichtorhallen.de/en/ausstellungen/hito-steyerl/
 END:VEVENT
 BEGIN:VEVENT
 UID:stubnitz-frontlineassembly-20270315@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270315T203000
 DTEND;TZID=Europe/Berlin:20270315T223000
 SUMMARY:Konzert · Front Line Assembly\, Caustic Grip\, Tactical Neutral I
@@ -888,7 +892,7 @@ URL:https://www.stubnitz.com/events/2027/mar/15-frontlineass.html
 END:VEVENT
 BEGIN:VEVENT
 UID:zeise-vertigo-20270316@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270316T200000
 DTEND;TZID=Europe/Berlin:20270316T220000
 SUMMARY:Kino · Alfred Hitchcock: Vertigo (1958) – Reihe Grosses Kino
@@ -899,8 +903,21 @@ DESCRIPTION:Filmgeschichtlicher Klassiker über Blick\, Wiederholung und O
 URL:https://www.zeise.de/film/4063
 END:VEVENT
 BEGIN:VEVENT
+UID:planetarium-struiwigh-20270317@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20270317T200000
+DTEND;TZID=Europe/Berlin:20270317T220000
+SUMMARY:Konzert · Electric Lights /AV Live – Nadia Struiwigh (Live Modu
+ lar\, IKIGAI) & Katja Ruge
+LOCATION:Planetarium Hamburg
+DESCRIPTION:Modular-Live-Set unter der Kuppel – Ambient/IDM als Raumerle
+ bnis.\n\nQuelle: Club-Sammelseite (11 Hamburger Clubs)\nhttps://de.ra.co/
+ events/2328437
+URL:https://de.ra.co/events/2328437
+END:VEVENT
+BEGIN:VEVENT
 UID:phoxxi-expandedhorizons-20261120-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -914,7 +931,7 @@ URL:https://www.deichtorhallen.de/en/ausstellungen/expanded-horizons/
 END:VEVENT
 BEGIN:VEVENT
 UID:dh-pensato-20261010-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -927,8 +944,20 @@ DESCRIPTION:Pensatos gestische Lack-Malerei ist pures Material und Wiederh
 URL:https://www.deichtorhallen.de/en/ausstellungen/joyce-pensato/
 END:VEVENT
 BEGIN:VEVENT
+UID:knust-scientist-20270321@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20270321T200000
+DTEND;TZID=Europe/Berlin:20270321T220000
+SUMMARY:Konzert · Scientist (Dub)
+LOCATION:Knust\, Hamburg
+DESCRIPTION:Einer der großen Dub-Mischpult-Pioniere aus Kingston – Kern
+  des Dub-Clusters.\n\nQuelle: Club-Sammelseite (11 Hamburger Clubs)\nhttp
+ s://www.technoairlines.com/events/hamburg/2027-03
+URL:https://www.technoairlines.com/events/hamburg/2027-03
+END:VEVENT
+BEGIN:VEVENT
 UID:stubnitz-vanwissem-nosferatu-20270330@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 TRANSP:TRANSPARENT
@@ -942,7 +971,7 @@ URL:https://www.stubnitz.com/events/2027/mar/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:stubnitz-undergroundyouth-20270331@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
@@ -954,7 +983,7 @@ URL:https://www.stubnitz.com/events/2027/mar/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:betty-blackmarble-20270411@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270411T200000
 DTEND;TZID=Europe/Berlin:20270411T220000
 SUMMARY:Konzert · Black Marble
@@ -968,7 +997,7 @@ URL:https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstal
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-thirdcoast-glass-20270412@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270412T193000
 DTEND;TZID=Europe/Berlin:20270412T213000
 SUMMARY:Konzert · Third Coast Percussion – Philip Glass at 90
@@ -979,8 +1008,20 @@ DESCRIPTION:Glass-Programm zum 90. – Minimal Music mit Schlagwerk.\n\nQu
 URL:https://www.elbphilharmonie.de/de/programm/third-coast-percussion/29246
 END:VEVENT
 BEGIN:VEVENT
+UID:molotow-junglebynight-20270415@kultur-kalender
+DTSTAMP:20261220T035054Z
+DTSTART;TZID=Europe/Berlin:20270415T200000
+DTEND;TZID=Europe/Berlin:20270415T220000
+SUMMARY:Konzert · Jungle By Night
+LOCATION:Molotow\, Hamburg
+DESCRIPTION:Amsterdamer Afrobeat-Band (Afrobeat\, Funk\, Post-Punk) – pa
+ sst zum Afrobeat/Fela-Cluster.\n\nQuelle: Club-Sammelseite (11 Hamburger 
+ Clubs)\nhttps://www.technoairlines.com/events/hamburg/2027-04
+URL:https://www.technoairlines.com/events/hamburg/2027-04
+END:VEVENT
+BEGIN:VEVENT
 UID:hk-unstablemedia-20261120-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -995,7 +1036,7 @@ URL:https://www.hamburger-kunsthalle.de/en/exhibitions/unstable-media-21st
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-mosaik-fatamorgana-20270419@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270419T193000
 DTEND;TZID=Europe/Berlin:20270419T213000
 SUMMARY:Konzert · Ensemble Mosaik / Bremer Lautsprecherorchester – »Fa
@@ -1009,7 +1050,7 @@ URL:https://www.elbphilharmonie.de/de/programm/ensemble-mosaik-grau-schuma
 END:VEVENT
 BEGIN:VEVENT
 UID:dokfilmwoche-2027-20270420@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -1023,7 +1064,7 @@ URL:https://www.hamburg.de/kultur/festival/dokumentarfilmwoche-382006
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-kuss-poppe-20270422@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270422T193000
 DTEND;TZID=Europe/Berlin:20270422T213000
 SUMMARY:Konzert · Kuss Quartett – Poppe\, Trojahn\, Mark Andre
@@ -1035,7 +1076,7 @@ URL:https://www.elbphilharmonie.de/de/programm/kuss-quartett/28795
 END:VEVENT
 BEGIN:VEVENT
 UID:phoxxi-lizjohnsonartur-20270423-eroeff@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 TRANSP:TRANSPARENT
@@ -1050,7 +1091,7 @@ URL:https://www.deichtorhallen.de/en/ausstellungen/liz-johnson-artur/
 END:VEVENT
 BEGIN:VEVENT
 UID:kh-choari-20270313-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -1063,7 +1104,7 @@ URL:https://kunsthaushamburg.de/en/exhibitions/cho-ari/
 END:VEVENT
 BEGIN:VEVENT
 UID:stubnitz-dilesque-20270427@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 TRANSP:TRANSPARENT
@@ -1075,7 +1116,7 @@ URL:https://www.stubnitz.com/events/2027/apr/
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-musikfest2027-20270430@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270605
 TRANSP:TRANSPARENT
@@ -1089,7 +1130,7 @@ URL:https://www.elbphilharmonie.de/en/festivals/hamburg-international-musi
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-gubaidulina-20270430@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270430T200000
 DTEND;TZID=Europe/Berlin:20270430T220000
 SUMMARY:Konzert · Musikfest-Eröffnung: Gubaidulina – Über Liebe und H
@@ -1103,7 +1144,7 @@ URL:https://www.elbphilharmonie.de/en/festivals/hamburg-international-musi
 END:VEVENT
 BEGIN:VEVENT
 UID:dh-dance-20270501-eroeff@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -1116,7 +1157,7 @@ URL:https://www.deichtorhallen.de/en/ausstellungen/
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-xenakis-20270501@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270501T193000
 DTEND;TZID=Europe/Berlin:20270501T213000
 SUMMARY:Konzert · Xenakis & Florian Weber – Elbtonal Percussion (das ne
@@ -1130,7 +1171,7 @@ URL:https://www.elbphilharmonie.de/de/programm/iannis-xenakis-florian-webe
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-prometheus-20270502@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270502T200000
 DTEND;TZID=Europe/Berlin:20270502T220000
 SUMMARY:Konzert · Kopatchinskaja / Ensemble Resonanz: »Prometheus«
@@ -1143,7 +1184,7 @@ URL:https://www.elbphilharmonie.de/en/whats-on/patricia-kopatchinskaja-ens
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-messthetics-jbl-20270510@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270510T193000
 DTEND;TZID=Europe/Berlin:20270510T213000
 SUMMARY:Konzert · The Messthetics & James Brandon Lewis: »Deface the Cur
@@ -1158,7 +1199,7 @@ URL:https://www.elbphilharmonie.de/en/festivals/internationales-musikfest-
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-decoder-reinholdtsen-20270512@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270512T200000
 DTEND;TZID=Europe/Berlin:20270512T220000
 SUMMARY:Konzert · Decoder Ensemble: Trond Reinholdtsen »The Followers of
@@ -1173,7 +1214,7 @@ URL:https://www.elbphilharmonie.de/en/festivals/internationales-musikfest-
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-nikolovska-shibe-orlando-20270513@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270513T193000
 DTEND;TZID=Europe/Berlin:20270513T213000
 SUMMARY:Konzert · Ema Nikolovska & Sean Shibe: »Orlando« – u. a. Laur
@@ -1186,7 +1227,7 @@ URL:https://www.elbphilharmonie.de/de/programm/EPKS/NM/
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-romitelli-badtrip-20270525@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270525T193000
 DTEND;TZID=Europe/Berlin:20270525T213000
 SUMMARY:Konzert · Le Balcon / Maxime Pascal: Romitelli »Professor Bad Tr
@@ -1201,7 +1242,7 @@ URL:https://www.elbphilharmonie.de/en/whats-on/le-balcon-maxime-pascal/286
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-eastman-femenine-20270528@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270528T193000
 DTEND;TZID=Europe/Berlin:20270528T213000
 SUMMARY:Konzert · Julius Eastman: Femenine – Wild Up
@@ -1214,7 +1255,7 @@ URL:https://www.elbphilharmonie.de/de/programm/julius-eastman-femenine/286
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-eastman-gayguerrilla-20270529@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270529T193000
 DTEND;TZID=Europe/Berlin:20270529T213000
 SUMMARY:Konzert · Julius Eastman: Gay Guerrilla – Wild Up
@@ -1227,7 +1268,7 @@ URL:https://www.elbphilharmonie.de/de/programm/julius-eastman-gay-guerrill
 END:VEVENT
 BEGIN:VEVENT
 UID:elphi-eastman-buddha-20270530@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270530T180000
 DTEND;TZID=Europe/Berlin:20270530T200000
 SUMMARY:★ Konzert · Julius Eastman: Buddha – Wild Up (vierstündige F
@@ -1242,7 +1283,7 @@ URL:https://www.elbphilharmonie.de/en/festivals/internationales-musikfest-
 END:VEVENT
 BEGIN:VEVENT
 UID:kurzfilmfestival-2027-20270601@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270607
 TRANSP:TRANSPARENT
@@ -1255,7 +1296,7 @@ URL:https://festival.shortfilm.com/en/home
 END:VEVENT
 BEGIN:VEVENT
 UID:zeise-stopmakingsense-20270601@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;TZID=Europe/Berlin:20270601T203000
 DTEND;TZID=Europe/Berlin:20270601T223000
 SUMMARY:Kino · Jonathan Demme: Stop Making Sense (Talking Heads) – Elbp
@@ -1268,7 +1309,7 @@ URL:https://www.zeise.de/film/3193
 END:VEVENT
 BEGIN:VEVENT
 UID:dh-dance-20270501-endet@kultur-kalender
-DTSTAMP:20261213T035614Z
+DTSTAMP:20261220T035054Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 TRANSP:TRANSPARENT
